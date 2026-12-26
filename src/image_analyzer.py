@@ -45,7 +45,7 @@ def analyze_image_with_groq(
         """
 
     completion = client.chat.completions.create(
-        model="qwen/qwen3.6-27b",
+        model="qwen/qwen3.8-27b",
         messages=[
             {
                 "role": "user",
