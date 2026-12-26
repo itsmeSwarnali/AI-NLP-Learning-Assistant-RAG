@@ -12,6 +12,8 @@ A Streamlit-based learning assistant that answers AI and NLP questions using Ret
 
 Learning Artificial Intelligence and Natural Language Processing often requires switching between lecture notes, documentation, diagrams, code examples, and online explanations. This project brings those activities into one conversational interface.
 
+The current implementation retrieves from pre-indexed AI/NLP learning materials and supports image analysis.
+
 The assistant can:
 
 - Answer AI and NLP questions using semantically retrieved study-note context
